@@ -1,1 +1,1 @@
-Welcome to the geras wiki!
+This repository serves as a space that will both store scripts and other elements derived from the GERAS project, and link to other elements developed by team members, found in other places and spaces.  Look to this wiki as the project develops further.
